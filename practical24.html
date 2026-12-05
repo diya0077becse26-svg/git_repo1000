@@ -1,0 +1,123 @@
+Experiment No. 24
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, 
+and deployment techniques as a mini project.
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Responsive college mini project website" name="description"/>
+  <title>
+   Campus Connect
+  </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+   *{
+  box-sizing:border-box}
+  body{
+  font-family:Arial;
+  margin:0;
+  background:#f3f6fb;
+  color:#243}
+  .nav{
+  background:#173b68;
+  color:white;
+  padding:18px 5%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap}
+  .nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:18px}
+  .hero{
+  background:#dcecff;
+  padding:55px 7%;
+  text-align:center}
+  .content{
+  max-width:1000px;
+  margin:25px auto;
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px}
+  .card{
+  background:white;
+  padding:22px;
+  border-radius:10px;
+  box-shadow:0 2px 8px #ccd}
+  .btn{
+  background:#1769aa;
+  color:white;
+  padding:10px 15px;
+  border:0;
+  border-radius:5px}
+  @media(max-width:700px){
+  .content{
+  grid-template-columns:1fr}
+  .hero{
+  padding:35px 5%}
+  }
+  </style>
+ </head>
+ <body>
+  <nav class="nav">
+   <strong>
+    Campus Connect
+   </strong>
+   <div>
+    <a href="#about">
+     About
+    </a>
+    <a href="#services">
+     Services
+    </a>
+    <a href="#contact">
+     Contact
+    </a>
+   </div>
+  </nav>
+  <header class="hero">
+   <h1>
+    Welcome to Campus Connect
+   </h1>
+   <p>
+    A responsive student information website
+   </p>
+   <button class="btn">
+    Explore
+   </button>
+  </header>
+  <main class="content" id="services">
+   <article class="card">
+    <h2>
+     Courses
+    </h2>
+    <p>
+     Explore academic programs and learning resources.
+    </p>
+   </article>
+   <article class="card">
+    <h2>
+     Events
+    </h2>
+    <p>
+     Stay updated with campus activities.
+    </p>
+   </article>
+   <article class="card">
+    <h2>
+     Student Support
+    </h2>
+    <p>
+     Find information and student services.
+    </p>
+   </article>
+  </main>
+  <footer id="contact" style="text-align:center;padding:20px;background:#173b68;color:white">
+   Campus Connect | Designed by Diya
+  </footer>
+ </body>
+</html>
+Note: Bootstrap is loaded from a CDN; an internet connection is required.
