@@ -1,0 +1,105 @@
+Experiment No. 10
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility 
+features to make the webpage usable by a wider range of users.
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Accessible Student Portal
+  </title>
+  <style>
+   body{
+  font:16px Arial;
+  margin:0;
+  color:#172b45}
+  a,button,input{
+  font:inherit}
+  a:focus,button:focus,input:focus{
+  outline:3px solid #f2a900;
+  outline-offset:3px}
+  .skip{
+  position:absolute;
+  left:-999px}
+  .skip:focus{
+  left:10px;
+  top:10px;
+  background:white;
+  padding:10px}
+  header,footer{
+  background:#173b68;
+  color:white;
+  padding:18px}
+  nav{
+  padding:15px;
+  background:#28598b}
+  nav a{
+  color:white;
+  margin-right:18px}
+  main{
+  max-width:800px;
+  margin:25px auto;
+  padding:20px}
+  label{
+  display:block;
+  margin:12px 0}
+  input{
+  display:block;
+  padding:10px;
+  width:100%;
+  box-sizing:border-box}
+  button{
+  padding:10px;
+  background:#1769aa;
+  color:white;
+  border:0}
+  </style>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to main content
+  </a>
+  <header>
+   <h1>
+    Accessible Student Portal
+   </h1>
+  </header>
+  <nav aria-label="Main navigation">
+   <a href="#main">
+    Home
+   </a>
+   <a href="#contact">
+    Contact
+   </a>
+  </nav>
+  <main id="main">
+   <img alt="Students walking on a university campus" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800" width="100%"/>
+   <h2>
+    Welcome, Diya
+   </h2>
+   <p>
+    Use the form below to contact the portal team.
+   </p>
+   <form id="contact">
+    <label for="email">
+     Email address
+    </label>
+    <input id="email" required="" type="email"/>
+    <label for="message">
+     Message
+    </label>
+    <input id="message" required=""/>
+    <button>
+     Send
+    </button>
+   </form>
+  </main>
+  <footer>
+   Accessible design for everyone
+  </footer>
+ </body>
+</html>
+
+ 
