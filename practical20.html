@@ -1,0 +1,104 @@
+Experiment No. 20
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors.
+Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Corrected College Website
+  </title>
+  <style>
+   *{
+  box-sizing:border-box}
+  body{
+  margin:0;
+  font-family:Arial;
+  background:#f3f6fb;
+  color:#243}
+  header{
+  background:#173b68;
+  color:white;
+  padding:22px;
+  text-align:center}
+  nav{
+  background:#28598b;
+  padding:14px;
+  text-align:center}
+  nav a{
+  color:white;
+  margin:0 14px;
+  text-decoration:none}
+  main{
+  max-width:850px;
+  margin:25px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px}
+  .cards{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap}
+  .card{
+  flex:1 1 200px;
+  background:#eaf2fc;
+  padding:18px;
+  border-radius:8px}
+  a:hover{
+  text-decoration:underline}
+  </style>
+ </head>
+ <body>
+  <header>
+   <h1>
+    Chitkara College Website
+   </h1>
+  </header>
+  <nav>
+   <a href="#about">
+    About
+   </a>
+   <a href="#courses">
+    Courses
+   </a>
+   <a href="#contact">
+    Contact
+   </a>
+  </nav>
+  <main>
+   <section id="about">
+    <h2>
+     About Us
+    </h2>
+    <p>
+     Welcome to the college information page.
+    </p>
+   </section>
+   <section id="courses">
+    <h2>
+     Courses
+    </h2>
+    <div class="cards">
+     <article class="card">
+      Computer Science
+     </article>
+     <article class="card">
+      Information Technology
+     </article>
+    </div>
+   </section>
+   <section id="contact">
+    <h2>
+     Contact
+    </h2>
+    <p>
+     Contact the college office for details.
+    </p>
+   </section>
+  </main>
+ </body>
+</html>
+
+ 
