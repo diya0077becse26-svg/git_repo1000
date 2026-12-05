@@ -1,0 +1,58 @@
+Experiment No. 11
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, 
+units, typography, and basic text styling.
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   CSS Styling Methods
+  </title>
+  <style>
+   body{
+  font-family:Arial,sans-serif;
+  background:#f3f6fb;
+  margin:30px;
+  color:#243}
+  h1{
+  color:#173b68;
+  font-size:2rem}
+  .note{
+  background:#e5f0ff;
+  padding:16px;
+  border-left:5px solid #1769aa}
+  p{
+  line-height:1.7}
+  a{
+  color:#1769aa}
+  </style>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <h1>
+   CSS Styling Methods
+  </h1>
+  <p style="color:#b45309;font-weight:bold">
+   This paragraph uses inline CSS.
+  </p>
+  <p class="note">
+   This box uses internal CSS through the class selector.
+  </p>
+  <p>
+   The external stylesheet is linked using the link element. Add CSS rules in style.css to style
+    this page.
+  </p>
+  <a href="#">
+   Sample link
+  </a>
+ </body>
+</html>
+style.css
+/* External CSS for Experiment 11 */
+body {
+    font-family: Arial, sans-serif;
+}
+
+ 
