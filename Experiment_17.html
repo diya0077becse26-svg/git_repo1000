@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   CSS Motion Effects
+  </title>
+  <style>
+  body{
+  font-family:Arial;
+  background:#f2f6fb;
+  padding:35px;
+  text-align:center;
+  color:#243}
+  .card{
+  display:inline-block;
+  background:white;
+  padding:28px;
+  margin:20px;
+  border-radius:12px;
+  box-shadow:0 4px 12px #ccd;
+  transition:transform .3s,box-shadow .3s}
+  .card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 10px 20px #aab}
+  button{
+  background:#1769aa;
+  color:white;
+  padding:12px 20px;
+  border:0;
+  border-radius:6px;
+  transition:background .3s,transform .3s}
+  button:hover{
+  background:#0d3d67;
+  transform:scale(1.08)}
+  .ball{
+  width:55px;
+  height:55px;
+  background:#e09b19;
+  border-radius:50%;
+  margin:25px auto;
+  animation:bounce 1.5s infinite alternate}
+  @keyframes bounce{
+  from{
+  transform:translateY(0)}
+  to{
+  transform:translateY(-35px)}
+  }
+</style>
+ </head>
+ <body>
+  <h1>
+   Transforms, Transitions and Animation
+  </h1>
+  <div class="card">
+   <h2>
+    Hover on Card
+   </h2>
+   <p>
+    Card moves and scales smoothly.
+   </p>
+   <button>
+    Hover Button
+   </button>
+  </div>
+  <div class="ball">
+  </div>
+  <p>
+   Animated bouncing element
+  </p>
+ </body>
+</html>

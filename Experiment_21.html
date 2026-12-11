@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Responsive Event Page
+  </title>
+  <style>
+  *{
+  box-sizing:border-box}
+  body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f6fb;
+  color:#243}
+  header{
+  background:#512c73;
+  color:white;
+  padding:30px;
+  text-align:center}
+  .gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  padding:25px;
+  max-width:1000px;
+  margin:auto}
+  .tile{
+  background:white;
+  padding:12px;
+  border-radius:10px}
+  .tile img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  border-radius:7px}
+  .tile p{
+  margin:8px 0}
+  @media(max-width:750px){
+  .gallery{
+  grid-template-columns:repeat(2,1fr)}
+  }
+  @media(max-width:480px){
+  .gallery{
+  grid-template-columns:1fr}
+  }
+</style>
+ </head>
+ <body>
+  <header>
+   <h1>
+    College Event Gallery
+   </h1>
+   <p>
+    Responsive images and optimized layout
+   </p>
+  </header>
+  <main class="gallery">
+   <article class="tile">
+    <img alt="Concert lights" loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"/>
+    <p>
+     Music Night
+    </p>
+   </article>
+   <article class="tile">
+    <img alt="Graduation ceremony" loading="lazy" src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600"/>
+    <p>
+     Graduation
+    </p>
+   </article>
+   <article class="tile">
+    <img alt="Conference event" loading="lazy" src="https://images.unsplash.com/photo-1503428593586-e225b39da4a8?w=600"/>
+    <p>
+     Conference
+    </p>
+   </article>
+  </main>
+ </body>
+</html>

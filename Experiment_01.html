@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Client–Server Demo
+  </title>
+  <style>
+  body{
+  font-family:Arial;
+  margin:0;
+  background:#f3f6fb;
+  color:#20304a}
+  header{
+  background:#173b68;
+  color:white;
+  padding:22px}
+  main{
+  max-width:850px;
+  margin:28px auto;
+  padding:24px;
+  background:white;
+  border-radius:12px}
+  button{
+  background:#1769aa;
+  color:white;
+  border:0;
+  padding:12px 18px;
+  border-radius:6px;
+  cursor:pointer}
+  .panel{
+  padding:14px;
+  background:#eef5ff;
+  border-radius:8px;
+  margin-top:16px}
+  code{
+  color:#075985}
+</style>
+ </head>
+ <body>
+  <header>
+   <h1>
+    Client–Server Architecture
+   </h1>
+   <p>
+    Browser (Client) → HTTP Request → Web Server → HTTP Response
+   </p>
+  </header>
+  <main>
+   <h2>
+    Observe an HTTP exchange
+   </h2>
+   <p>
+    Click the button and inspect the request in Browser Developer Tools → Network.
+   </p>
+   <button onclick="getData()">
+    Send Request
+   </button>
+   <div class="panel" id="result">
+    Response will appear here.
+   </div>
+   <script>
+    function getData(){const data={student:"Diya",course:"Introduction to Web
+    Technologies",status:"200 OK"};document.getElementById("result").textContent="HTTP 200 OK —
+    "+JSON.stringify(data);console.log("Request: GET /student-data");console.log("Response: 200
+    OK",data);}
+   </script>
+  </main>
+ </body>
+</html>

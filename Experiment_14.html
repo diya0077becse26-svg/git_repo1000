@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Food Menu Flexbox
+  </title>
+  <style>
+  body{
+  font-family:Arial;
+  background:#f7f5f0;
+  margin:0;
+  padding:25px;
+  color:#302b25}
+  .menu{
+  display:flex;
+  flex-direction:row;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:stretch;
+  gap:20px}
+  .item{
+  flex:1 1 210px;
+  max-width:260px;
+  background:white;
+  border-radius:12px;
+  padding:18px;
+  box-shadow:0 3px 10px #ddd}
+  .item h2{
+  color:#8b4513}
+  .price{
+  font-weight:bold;
+  color:#28734b}
+  @media(max-width:500px){
+  .menu{
+  flex-direction:column}
+  .item{
+  max-width:none}
+  }
+</style>
+ </head>
+ <body>
+  <h1>
+   Campus Food Menu
+  </h1>
+  <div class="menu">
+   <article class="item">
+    <h2>
+     Veg Burger
+    </h2>
+    <p>
+     Fresh vegetable patty
+    </p>
+    <p class="price">
+     ₹90
+    </p>
+   </article>
+   <article class="item">
+    <h2>
+     Pizza
+    </h2>
+    <p>
+     Cheese and vegetables
+    </p>
+    <p class="price">
+     ₹160
+    </p>
+   </article>
+   <article class="item">
+    <h2>
+     Sandwich
+    </h2>
+    <p>
+     Grilled cheese sandwich
+    </p>
+    <p class="price">
+     ₹80
+    </p>
+   </article>
+   <article class="item">
+    <h2>
+     Cold Coffee
+    </h2>
+    <p>
+     Chilled creamy coffee
+    </p>
+    <p class="price">
+     ₹70
+    </p>
+   </article>
+  </div>
+ </body>
+</html>

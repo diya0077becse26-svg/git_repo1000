@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Pseudo Classes and Elements
+  </title>
+  <style>
+  body{
+  font-family:Arial;
+  background:#f3f6fb;
+  padding:30px;
+  color:#243}
+  .card{
+  max-width:600px;
+  background:white;
+  padding:25px;
+  border-radius:12px}
+  a{
+  color:#1769aa;
+  text-decoration:none}
+  a:hover{
+  color:#b45309;
+  text-decoration:underline}
+  button{
+  padding:10px 18px;
+  border:0;
+  background:#1769aa;
+  color:white;
+  border-radius:5px}
+  button:hover{
+  background:#0d3d67}
+  .topic::before{
+  content:"★ ";
+  color:#e09b19}
+  .topic::after{
+  content:" ✓";
+  color:#28734b}
+  li:first-child{
+  font-weight:bold;
+  color:#1769aa}
+  input:focus{
+  outline:3px solid #f2a900}
+</style>
+ </head>
+ <body>
+  <div class="card">
+   <h1>
+    Pseudo Selectors Demo
+   </h1>
+   <p class="topic">
+    HTML5 and CSS3
+   </p>
+   <ul>
+    <li>
+     Selectors
+    </li>
+    <li>
+     Flexbox
+    </li>
+    <li>
+     Responsive design
+    </li>
+   </ul>
+   <a href="#">
+    Read more
+   </a>
+   <p>
+    <button>
+     Explore
+    </button>
+   </p>
+   <input placeholder="Focus this field"/>
+  </div>
+ </body>
+</html>
